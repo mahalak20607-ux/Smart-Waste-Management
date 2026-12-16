@@ -5,6 +5,7 @@ const dotenv = require("dotenv");
 const connectDB = require("./config/db");
 
 dotenv.config();
+console.log("JWT_SECRET configured:", Boolean(process.env.JWT_SECRET));
 
 const app = express();
 
