@@ -36,6 +36,12 @@ Users can register, log in, submit waste reports, and track their submitted requ
 - Vite
 - CSS
 
+## 🌐 Live Deployment
+
+- **Frontend (Vercel):** https://smart-waste-management-nine-pearl.vercel.app/
+- **Backend (Render):** https://smart-waste-management-qfk1.onrender.com
+
+
 **Backend**
 - Node.js
 - Express.js
